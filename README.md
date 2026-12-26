@@ -3,7 +3,7 @@
 
 A web app that estimates a student’s mental health score from their social media use, study, sleep, physical activity and stress level. It uses a Random Forest regression model served by a FastAPI backend, with a plain HTML, CSS and JavaScript frontend.
 
-**API:** https://mental-health-score-model-2-1p8y.onrender.com
+**API:** https://mental-health-score-model-3-pgjc.onrender.com/
 
 > This is a model estimate for learning purposes, not a medical diagnosis. If you are struggling, talk to a counsellor or someone you trust.
 
