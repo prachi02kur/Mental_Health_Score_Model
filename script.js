@@ -1,4 +1,4 @@
-const API_URL = "https://mental-health-score-model-2-1p8y.onrender.com";
+const API_URL = "https://mental-health-score-model-2-1p8y.onrender.com/predict";
 
 // Values must match the Literal types in the backend exactly.
 const OPTIONS = {
